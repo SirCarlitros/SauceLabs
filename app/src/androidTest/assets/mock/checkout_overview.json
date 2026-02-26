@@ -1,0 +1,15 @@
+{
+  "orderId": "mock-order-999",
+  "items": [
+    { "id": "1", "name": "Sauce Labs Backpack",   "price": 29.99 },
+    { "id": "2", "name": "Sauce Labs Bike Light", "price": 9.99  }
+  ],
+  "subtotal": 39.98,
+  "tax": 3.20,
+  "total": 43.18,
+  "shippingAddress": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "zipCode": "10001"
+  }
+}

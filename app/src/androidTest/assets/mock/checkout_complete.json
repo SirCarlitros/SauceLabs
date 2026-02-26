@@ -1,0 +1,6 @@
+{
+  "orderId": "mock-order-999",
+  "status": "confirmed",
+  "message": "THANK YOU FOR YOUR ORDER",
+  "dispatchDate": "2026-03-01"
+}

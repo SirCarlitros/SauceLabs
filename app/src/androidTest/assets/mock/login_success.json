@@ -1,0 +1,11 @@
+{
+  "access_token": "mock-token-abc123",
+  "token_type": "Bearer",
+  "expires_in": 3600,
+  "user": {
+    "id": "1",
+    "username": "standard_user",
+    "firstName": "John",
+    "lastName": "Doe"
+  }
+}
