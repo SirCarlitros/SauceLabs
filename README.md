@@ -1,4 +1,4 @@
-# SauceLabs Android UI Automation
+# Android UI Automation
 
 End-to-end UI automation suite for the SauceLabs demo Android application, built with **Espresso** and **Kotlin**, following the **Page Object Model** pattern.
 
